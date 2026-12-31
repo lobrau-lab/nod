@@ -1,0 +1,22 @@
+{
+  "$schema": "https://nod.n8n.io/docs/schemas/apps/v1/app.schema.json",
+  "displayName": "EVR Universe",
+  "icon": "./io.n8n.nod/icon.svg",
+  "categories": ["Productivity"],
+  "connection": {
+    "type": "mcp",
+    "server": "evr-universe",
+    "authentication": ["none"]
+  },
+  "prompts": [
+    "Search the offline Emergency Library for water purification steps.",
+    "Run the Pyro epistemic abstention gate before executing this high-stakes workflow.",
+    "Simulate causal blast radius if step 3 fails in my browser automation."
+  ],
+  "requirements": [
+    "Local Python 3 and /Users/tk/projects/evr-universe checkout on this machine."
+  ],
+  "limitations": [
+    "Runs strictly locally over stdio; high-stakes actions still require explicit Owner approval under AEGIS."
+  ]
+}

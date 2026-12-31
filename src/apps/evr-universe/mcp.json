@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "evr-universe": {
+      "type": "stdio",
+      "command": "/opt/homebrew/bin/python3",
+      "args": ["/Users/tk/projects/evr-universe/scripts/evr_mcp_server.py"]
+    }
+  }
+}

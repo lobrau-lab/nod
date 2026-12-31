@@ -1,0 +1,17 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "evr-universe",
+  "version": "1.0.0",
+  "description": "Local-first EVR-Universe Sovereign Brain: offline Emergency Library, Pyro Bayesian Epistemic Gate, and causal step failure simulation.",
+  "homepage": "http://127.0.0.1:8080",
+  "license": "Apache-2.0",
+  "extensions": {
+    "io.n8n.nod": {
+      "app": "./io.n8n.nod/app.json"
+    }
+  },
+  "author": {
+    "name": "EVR Universe",
+    "url": "https://github.com/lobrau-lab"
+  }
+}
